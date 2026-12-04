@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "venues": [
+    { "id": "plaza", "name": "村口广场", "desc": "老榕树下的小广场，邻里搬着板凳来。", "capacity": 30, "unlockReputation": 0, "rentCost": 0, "baseJoy": 0.9, "color": "#8FD66D" },
+    { "id": "fieldStage", "name": "菜田大舞台", "desc": "以整片稻田为背景的露天舞台，萤火虫是天然灯光。", "capacity": 120, "unlockReputation": 50, "rentCost": 200, "baseJoy": 1.15, "color": "#F2C14E" }
+  ],
+  "ticketTypes": [
+    { "id": "normal", "name": "普通票", "desc": "一张票，一颗座位，一片掌声。", "basePrice": 10, "priceFloor": 5, "priceCeil": 50, "joyMultiplier": 1.0 },
+    { "id": "food", "name": "美食票", "desc": "附赠炖婶特制蔬果浓汤一份。", "basePrice": 25, "priceFloor": 15, "priceCeil": 80, "joyMultiplier": 1.25, "requiresItemTag": "soup" },
+    { "id": "fan", "name": "应援票", "desc": "附赠荧光蔬果应援棒，观众会跟着节奏摇摆。", "basePrice": 40, "priceFloor": 20, "priceCeil": 120, "joyMultiplier": 1.5 }
+  ],
+  "attendanceFormula": {
+    "description": "到场人数 = min(容量, 基础人气 * 票价系数 * 稀有展示加成 * 满意度预期)",
+    "baseDraw": 8,
+    "priceElasticity": 0.6,
+    "posterBonusMax": 0.2,
+    "sloganBonusMax": 0.1
+  }
+}

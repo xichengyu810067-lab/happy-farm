@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "villagers": [
+    { "id": "congBo", "name": "葱伯", "title": "菜园老农", "likesCategories": ["leaf"], "favoriteCropId": "greenOnion", "arriveReputation": 0, "minShowRarity": 1, "color": "#9BD45F", "dialogueIntro": "咳咳，我这块老骨头就爱听葱在风里的声音。", "dialogueLike": "哎呀，这曲子有葱香！" },
+    { "id": "jiaoMei", "name": "椒妹", "title": "辣味狂热少女", "likesCategories": ["fruit"], "favoriteCropId": "chili", "arriveReputation": 0, "minShowRarity": 1, "color": "#E0332B", "dialogueIntro": "音乐要够辣才带感！软绵绵的我会睡着哦。", "dialogueLike": "哇啊啊这个高音像吞了三根辣椒！" },
+    { "id": "yaYa", "name": "芽芽", "title": "菜村孩童", "likesCategories": ["leaf", "fruit"], "favoriteCropId": "lettuce", "arriveReputation": 0, "minShowRarity": 1, "color": "#7CCB5F", "dialogueIntro": "姐姐说演唱会会有爆米花味的星星！是真的吗？", "dialogueLike": "我、我以后也要种出会唱歌的菜！" },
+    { "id": "dunShen", "name": "炖婶", "title": "大锅料理长", "likesCategories": ["root"], "favoriteCropId": "carrot", "arriveReputation": 5, "minShowRarity": 2, "color": "#D8B36A", "dialogueIntro": "好音乐和一锅好炖菜一样，要慢火细炖。", "dialogueLike": "这旋律炖得入味，下饭！" },
+    { "id": "guaGuaDoc", "name": "瓜瓜博士", "title": "作物学者", "likesCategories": ["fruit", "special"], "favoriteCropId": "moonmelon", "arriveReputation": 15, "minShowRarity": 3, "color": "#B8C6F0", "dialogueIntro": "从声学角度看，月瓜的共鸣频率是完美的。你种得出来吗？", "dialogueLike": "精彩！这段泛音值得写进论文！" },
+    { "id": "lanLan", "name": "兰兰", "title": "花艺师", "likesCategories": ["flower"], "favoriteCropId": "auroraRose", "arriveReputation": 30, "minShowRarity": 4, "color": "#B06BFF", "dialogueIntro": "没有花的舞台就像没有盐的汤。", "dialogueLike": "这曲子……闻起来像极光下的玫瑰园。" },
+    { "id": "fengXin", "name": "风信", "title": "流浪吟游者", "likesCategories": ["special"], "favoriteCropId": "voidTruffle", "arriveReputation": 60, "minShowRarity": 5, "color": "#4B3B69", "dialogueIntro": "我走过十二个村子，听说菜村有种能听见宇宙低语的作物。", "dialogueLike": "值了，这趟旅程就为这一段音。" },
+    { "id": "villageChief", "name": "菜村长", "title": "菜村村长", "likesCategories": ["special", "flower"], "favoriteCropId": "legendTomato", "arriveReputation": 80, "minShowRarity": 5, "color": "#FFD54A", "dialogueIntro": "首席音乐家，菜村之声音乐节就拜托你了。", "dialogueLike": "初代首席的歌声……我在传说番茄里听到了。" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "note": "种子物品由 crops.json 的 seedPrice 自动派生（seed_{cropId}），此处只定义非种子商品。",
+  "items": [
+    { "id": "fert_basic", "name": "普通肥料", "desc": "鱼粉与草木灰混合，小幅提升品质概率。", "type": "fertilizer", "price": 10, "effectKind": "quality", "effectValue": 0.10 },
+    { "id": "fert_organic", "name": "有机肥料", "desc": "菜村堆肥秘方，提质又催产。", "type": "fertilizer", "price": 30, "effectKind": "quality", "effectValue": 0.25, "extraEffectKind": "growthSpeed", "extraEffectValue": 0.10 },
+    { "id": "fert_secret", "name": "秘制肥料", "desc": "首席音乐家调配的传说堆肥，作物听了会长大声。", "type": "fertilizer", "price": 80, "effectKind": "quality", "effectValue": 0.45, "extraEffectKind": "growthSpeed", "extraEffectValue": 0.20 },
+    { "id": "can_bronze", "name": "铜制洒水器", "desc": "一次浇灌直线 3 格。", "type": "tool", "price": 120, "effectKind": "waterRange", "effectValue": 3 },
+    { "id": "can_silver", "name": "银制洒水器", "desc": "一次浇灌 3x3 范围。", "type": "tool", "price": 350, "effectKind": "waterRange", "effectValue": 9 },
+    { "id": "glove_harvest", "name": "丰收手套", "desc": "采收时追加 1 颗收成的概率提升。", "type": "tool", "price": 260, "effectKind": "yieldBonus", "effectValue": 0.20 },
+    { "id": "bag_bamboo", "name": "竹编背袋", "desc": "仓库容量 +40 格。", "type": "tool", "price": 180, "effectKind": "storage", "effectValue": 40 },
+    { "id": "baton_conductor", "name": "指挥棒", "desc": "演唱会满意度结算 +5%。作曲台解锁后可购买。", "type": "tool", "price": 500, "effectKind": "concertJoy", "effectValue": 0.05 }
+  ]
+}

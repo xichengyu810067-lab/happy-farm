@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sampleRate": 44100,
+  "defaultBpm": 100,
+  "maxSongBars": 8,
+  "scaleSemitones": [0, 2, 4, 7, 9],
+  "categoryRanges": {
+    "leaf": [48, 59],
+    "root": [55, 67],
+    "fruit": [62, 84],
+    "flower": [72, 86],
+    "special": [81, 88]
+  },
+  "sequencer": {
+    "beatsPerBar": 4,
+    "defaultBars": 2,
+    "maxTracks": 4,
+    "maxNotesPerTrack": 64
+  },
+  "tracks": [
+    { "id": "bass", "name": "低音部", "roleHint": "leaf", "gain": 0.9 },
+    { "id": "pulse", "name": "节拍部", "roleHint": "root", "gain": 0.7 },
+    { "id": "melody", "name": "主旋律", "roleHint": "fruit", "gain": 1.0 },
+    { "id": "sparkle", "name": "点缀部", "roleHint": "flower", "gain": 0.6 }
+  ],
+  "qualityTimbreBonus": [
+    { "quality": 2, "brightness": 0.10, "gain": 0.05 },
+    { "quality": 3, "brightness": 0.25, "gain": 0.10 }
+  ],
+  "songScoring": {
+    "lengthSweetSpotBars": 4,
+    "rarityWeightPerNote": 0.6,
+    "varietyWeight": 0.4,
+    "scaleMatchBonus": 0.15
+  },
+  "showRarityWeights": [
+    { "minRarity": 1, "attract": 1 },
+    { "minRarity": 2, "attract": 2 },
+    { "minRarity": 3, "attract": 3 },
+    { "minRarity": 4, "attract": 6 },
+    { "minRarity": 5, "attract": 12 }
+  ]
+}

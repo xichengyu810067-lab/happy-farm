@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "recipes": [
+    { "id": "r_starberry", "type": "fixed", "name": "星光邂逅", "inputs": [ { "cropId": "tomato", "count": 1, "minQuality": 1 }, { "cropId": "strawberry", "count": 1, "minQuality": 1 } ], "output": { "cropId": "starberry", "count": 1 }, "successRate": 1.0, "coinCost": 30 },
+    { "id": "r_amberPumpkin", "type": "fixed", "name": "大地暖鼓", "inputs": [ { "cropId": "potato", "count": 2, "minQuality": 1 }, { "cropId": "corn", "count": 1, "minQuality": 1 } ], "output": { "cropId": "amberPumpkin", "count": 1 }, "successRate": 1.0, "coinCost": 40 },
+    { "id": "r_cloudKale", "type": "fixed", "name": "山雾凝叶", "inputs": [ { "cropId": "lettuce", "count": 2, "minQuality": 2 }, { "cropId": "eggplant", "count": 1, "minQuality": 1 } ], "output": { "cropId": "cloudKale", "count": 1 }, "successRate": 1.0, "coinCost": 45 },
+    { "id": "r_moonmelon", "type": "fixed", "name": "月下甜润", "inputs": [ { "cropId": "radish", "count": 2, "minQuality": 1 }, { "cropId": "carrot", "count": 2, "minQuality": 1 } ], "output": { "cropId": "moonmelon", "count": 1 }, "successRate": 1.0, "coinCost": 50 },
+    { "id": "r_frostMint", "type": "fixed", "name": "辛凉一夏", "inputs": [ { "cropId": "cabbage", "count": 2, "minQuality": 1 }, { "cropId": "corn", "count": 1, "minQuality": 2 } ], "output": { "cropId": "frostMint", "count": 1 }, "successRate": 1.0, "coinCost": 45 },
+    { "id": "r_neonDragonfruit", "type": "fixed", "name": "霓虹夜色", "inputs": [ { "cropId": "starberry", "count": 2, "minQuality": 1 }, { "cropId": "moonmelon", "count": 1, "minQuality": 2 } ], "output": { "cropId": "neonDragonfruit", "count": 1 }, "successRate": 0.9, "coinCost": 120 },
+    { "id": "r_thunderGinger", "type": "fixed", "name": "雷雨交加", "inputs": [ { "cropId": "cloudKale", "count": 1, "minQuality": 1 }, { "cropId": "amberPumpkin", "count": 1, "minQuality": 2 } ], "output": { "cropId": "thunderGinger", "count": 1 }, "successRate": 0.9, "coinCost": 130 },
+    { "id": "r_auroraRose", "type": "fixed", "name": "极光之约", "inputs": [ { "cropId": "frostMint", "count": 2, "minQuality": 2 }, { "cropId": "moonmelon", "count": 1, "minQuality": 2 } ], "output": { "cropId": "auroraRose", "count": 1 }, "successRate": 0.85, "coinCost": 150 },
+    { "id": "r_duskFig", "type": "fixed", "name": "日落和声", "inputs": [ { "cropId": "moonmelon", "count": 1, "minQuality": 2 }, { "cropId": "starberry", "count": 2, "minQuality": 1 } ], "output": { "cropId": "duskFig", "count": 1 }, "successRate": 0.85, "coinCost": 220 },
+    { "id": "r_phoenixChili", "type": "fixed", "name": "浴火重生", "inputs": [ { "cropId": "neonDragonfruit", "count": 2, "minQuality": 2 }, { "cropId": "thunderGinger", "count": 1, "minQuality": 2 } ], "output": { "cropId": "phoenixChili", "count": 1 }, "successRate": 0.75, "coinCost": 400 },
+    { "id": "r_celestialLotus", "type": "fixed", "name": "云上浮香", "inputs": [ { "cropId": "auroraRose", "count": 2, "minQuality": 2 }, { "cropId": "cloudKale", "count": 1, "minQuality": 3 } ], "output": { "cropId": "celestialLotus", "count": 1 }, "successRate": 0.75, "coinCost": 420 },
+    { "id": "r_voidTruffle", "type": "fixed", "name": "现实缝隙", "inputs": [ { "cropId": "duskFig", "count": 1, "minQuality": 2 }, { "cropId": "thunderGinger", "count": 2, "minQuality": 2 } ], "output": { "cropId": "voidTruffle", "count": 1 }, "successRate": 0.7, "coinCost": 450 },
+    { "id": "r_legendTomato", "type": "fixed", "name": "菜村之心", "rarityCheck": false, "inputs": [ { "cropId": "phoenixChili", "count": 1, "minQuality": 2 }, { "cropId": "celestialLotus", "count": 1, "minQuality": 2 }, { "cropId": "voidTruffle", "count": 1, "minQuality": 2 } ], "output": { "cropId": "legendTomato", "count": 1 }, "successRate": 0.6, "coinCost": 1000 }
+  ],
+  "mutation": {
+    "description": "任意两颗同稀有度作物投入合成台，有小概率变异出更高一阶的随机作物（赌狗玩法）。失败时材料不退，转化为等值肥料。",
+    "rules": [
+      { "fromRarity": 1, "toRarity": 2, "chance": 0.35, "coinCost": 15 },
+      { "fromRarity": 2, "toRarity": 3, "chance": 0.22, "coinCost": 50 },
+      { "fromRarity": 3, "toRarity": 4, "chance": 0.12, "coinCost": 140 },
+      { "fromRarity": 4, "toRarity": 5, "chance": 0.06, "coinCost": 380 }
+    ]
+  }
+}
